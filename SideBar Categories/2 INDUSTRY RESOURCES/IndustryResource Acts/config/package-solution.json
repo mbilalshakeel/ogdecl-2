@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "industry-acts-client-side-solution",
+    "id": "afdd60e3-c83f-4a39-9e9b-4905441c5e41",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "IndustryActs description"
+      },
+      "longDescription": {
+        "default": "IndustryActs description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "industry-acts Feature",
+        "description": "The feature that activates elements of the industry-acts solution.",
+        "id": "a1a2e09b-1d98-4379-ab78-110dbf239366",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/industry-acts.sppkg"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "medicalpart",
+    "libraryId": "3f3e7909-7501-4109-80d5-56a0cc16b38a",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "medicalpart",
+    "solutionShortDescription": "medicalpart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

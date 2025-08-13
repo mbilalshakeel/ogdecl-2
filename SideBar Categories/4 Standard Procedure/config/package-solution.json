@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "standard-procedure-client-side-solution",
+    "id": "61e07b38-058e-4a00-9485-20905acec74a",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "StandardProcedure description"
+      },
+      "longDescription": {
+        "default": "StandardProcedure description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "standard-procedure Feature",
+        "description": "The feature that activates elements of the standard-procedure solution.",
+        "id": "457c1b35-cbcc-42ae-82b4-0103a69b628f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/standard-procedure.sppkg"
+  }
+}

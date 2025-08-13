@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "industry-e-p-rules",
+    "libraryId": "b49d8a92-e0ac-4f79-a978-86e04f845675",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "IndustryE&PRules",
+    "solutionShortDescription": "IndustryE&PRules description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

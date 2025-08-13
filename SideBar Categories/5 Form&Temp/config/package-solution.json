@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "form-temp-sol-client-side-solution",
+    "id": "0deed5fb-d25b-4c08-8c00-ac40a13d1080",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Form&Temp-sol description"
+      },
+      "longDescription": {
+        "default": "Form&Temp-sol description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "form-temp-sol Feature",
+        "description": "The feature that activates elements of the form-temp-sol solution.",
+        "id": "963338db-2774-4a33-a676-9134cf6263bc",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/form-temp-sol.sppkg"
+  }
+}

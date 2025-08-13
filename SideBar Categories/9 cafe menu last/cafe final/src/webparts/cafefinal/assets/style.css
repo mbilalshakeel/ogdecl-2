@@ -1,0 +1,234 @@
+/* Import Poppins Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+.menuContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  background-color: #eaf5fd;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.menuLeft, .menuCenter, .menuRight {
+  flex: 1;
+  padding: 10px;
+}
+.menuLeft {
+  font-size: 12px;
+  font-weight: 400;
+  text-align: left;
+  position: relative;
+  padding: 10px;
+}
+
+.menuLeft:after {
+  background-color: #0078d4;
+  bottom: -25px;
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 59px;
+  width: 1.5px;
+}
+.menuCenter {
+  text-align: center;
+}
+
+.menuRight {
+  text-align: right;
+  position: relative;
+  padding: 10px;
+}
+
+.menuRight:before {
+  background-color: #0078d4;
+  bottom: -9px;
+  content: "";
+  left: 0;
+  position: absolute;
+  top: 61px;
+  width: 1.5px;
+}
+
+.menuContainer h1 {
+  color: #0494dd;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.menuContainer h2 {
+  font-size: 14px;
+  border-bottom: 2px solid #0078d4;
+  color: #0078d4;
+  font-weight: 500;
+  margin-top: 15px;
+  padding-bottom: 5px;
+}
+
+.menuContainer p {
+  font-size: 9px;
+  margin: 4px -2px;
+}
+.ogdclWeeklyMenuContainer h1 {
+  color: #0494dd;
+  font-size: 23px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.ogdclWeeklyMenuContainer h3 {
+  color: #0078d4;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+
+.menus {
+  margin-top: 20px;
+}
+
+.topMenus {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.bottomMenu {
+  margin-top: 20px;
+}
+
+.menuSection {
+  margin-bottom: 20px;
+  flex: 1;
+  padding: 10px;
+}
+
+.menuItem {
+  margin-bottom: 10px;
+}
+
+.menuItem h3 {
+  color: #0078d4;
+  font-size: 16px;
+  margin: 0;
+}
+
+.menuItem ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menuItem ul li {
+  background-color: #fff;
+  border: 1px solid #ccdce7;
+  border-radius: 5px;
+  color: #454343;
+  font-size: 14px;
+  font-weight: 500;
+  height: 55px;
+  margin: 5px 0;
+  padding: 10px;
+}
+
+.dailyMenu h2, .fastFoodMenu h2, .healthyMenu h2, .pizzaMenu h2 {
+  color: #0078d4;
+  font-size: 18px;
+}
+
+.menuImage {
+  border-radius: 5px;
+  display: block;
+  height: 166px;
+  margin-bottom: 10px;
+  width: 289px;
+}
+.pizzaMenuContainer {
+  align-items: center;
+  background-color: #fff;
+  border-bottom: 1px solid #ccc;
+  border-top: 1px solid #ccc;
+  display: flex;
+  gap: 5px;
+  height: 190px;
+  justify-content: space-between;
+}
+
+
+.pizzaImageContainer {
+  flex: 1;
+  max-width: 250px;
+}
+
+.pizzaImage {
+  border-radius: 5px;
+  height: 130px;
+  margin-left: 20px;
+  margin-top: 30px;
+  width: 270px;
+}
+
+.pizzaMenuContent {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding: 53px;
+}
+
+.pizzaMenuContent h2 {
+  color: #0078d4;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.pizzaMenuContent .menuItem {
+  font-weight: 500;
+  color: #333;
+  display: flex
+;
+  font-size: 12px;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+.pizzaMenuContent .menuItem p {
+  font-weight: 500;
+  font-size: 14px;
+  flex: 1;
+  margin: 0;
+  text-align: left;
+}
+
+.pizzaMenuContent .menuItem a {
+  font-size: 16px;
+  color: #0078d4;
+  flex: 0;
+  font-weight: 700;
+  min-width: 100px;
+  text-decoration: none;
+}
+
+.dailyMenu h2, .fastFoodMenu h2, .healthyMenu h2 {
+  color: #0078d4;
+  font-size: 18px;
+  font-weight: 600;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.dailyMenu h2:after, .fastFoodMenu h2:after, .healthyMenu h2:after {
+  background-color: #0078d4;
+  content: "";
+  display: block;
+  height: 1.5px;
+  margin: 5px auto 0;
+  width: 290px;
+}

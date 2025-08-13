@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "hse-qnews-client-side-solution",
+    "id": "4ec157e7-586f-481c-a28c-6fbbc30a1e6e",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "HSEQnews description"
+      },
+      "longDescription": {
+        "default": "HSEQnews description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "hse-qnews Feature",
+        "description": "The feature that activates elements of the hse-qnews solution.",
+        "id": "d45ca05f-9f1d-459a-96fe-47919a6a2459",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/hse-qnews.sppkg"
+  }
+}

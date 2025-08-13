@@ -1,0 +1,102 @@
+/* Container styling */
+.ogdclproduction-container {
+  width: 100%;
+  background-color: #007dc5; /* Blue background */
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* Header styling */
+.ogdclproduction-header {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 10px;
+  border-radius: 3px 3px 0 0;
+  text-align: left;
+}
+
+/* Content styling */
+.ogdclproduction-content {
+  background-color: #007dc5; /* Match container background */
+  padding: 10px;
+}
+
+/* List styling */
+.ogdclproduction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* List item styling */
+.ogdclproduction-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid white;
+  color: white;
+  font-size: 1rem;
+}
+
+/* Label on the left */
+.ogdclproduction-label {
+  display: inline-block;
+}
+
+/* Value on the right */
+.ogdclproduction-value {
+  font-weight: bold;
+  display: inline-block;
+}
+
+/* Responsive adjustments using media queries */
+
+/* Medium screens (Tablets) */
+@media (max-width: 768px) {
+  .ogdclproduction-header {
+      font-size: 1.1rem;
+      padding: 8px;
+  }
+
+  .ogdclproduction-item {
+      font-size: 0.9rem;
+      padding: 8px 0;
+  }
+
+  .ogdclproduction-value {
+      font-size: 0.9rem;
+  }
+}
+
+/* Small screens (Mobile) */
+@media (max-width: 480px) {
+  .ogdclproduction-container {
+      padding: 10px;
+  }
+
+  .ogdclproduction-header {
+      font-size: 1rem;
+      padding: 6px;
+      text-align: center; /* Center the header text on mobile */
+  }
+
+  .ogdclproduction-content {
+      padding: 8px;
+  }
+
+  .ogdclproduction-item {
+      flex-direction: column; /* Stack label and value on top of each other */
+      align-items: flex-start;
+      padding: 6px 0;
+  }
+
+  .ogdclproduction-label,
+  .ogdclproduction-value {
+      font-size: 0.85rem;
+  }
+
+  .ogdclproduction-value {
+      margin-top: 5px; /* Add space between label and value */
+  }
+}

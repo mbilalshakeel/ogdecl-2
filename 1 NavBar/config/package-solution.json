@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "side-bar-landing-client-side-solution",
+    "id": "35f23245-d921-4196-b718-0626a036777a",
+    "version": "1.1.0.2",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SideBarLanding description"
+      },
+      "longDescription": {
+        "default": "SideBarLanding description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "side-bar-landing Feature",
+        "description": "The feature that activates elements of the side-bar-landing solution.",
+        "id": "fcb18c4b-7b60-428b-a224-0af76d740269",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/side-bar-landing.sppkg"
+  }
+}

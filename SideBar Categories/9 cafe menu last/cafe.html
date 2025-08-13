@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OGDCL Weekly Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>OGDCL WEEKLY MENU</h1>
+            <div class="info">
+                <div>
+                    <h2>PRICING</h2>
+                    <p>OFFICER: 315<br>STAFF: 200</p>
+                </div>
+                <div>
+                    <h2>CONTACT NO</h2>
+                    <p>EXT NO: 3008 (OFFICERS CAFE)<br>EXT NO: 3287 (BI CAFE)</p>
+                </div>
+            </div>
+        </header>
+        <div class="menu-sections">
+            <div class="menu">
+                <img src="daily-menu.jpg" alt="Daily Menu" class="menu-img">
+                <h2>DAILY MENU</h2>
+                <p><strong>Monday</strong><br>Beef Banu Pulao, Black Channay...</p>
+                <p><strong>Tuesday</strong><br>Aloo Mutton, Mix Daal...</p>
+                <!-- Add remaining days -->
+            </div>
+            <div class="menu">
+                <img src="fast-food.jpg" alt="Fast Food Menu" class="menu-img">
+                <h2>FAST FOOD MENU</h2>
+                <p><strong>Monday</strong><br>Apple Cabbage Salad, Chicken Paratha...</p>
+                <!-- Add remaining days -->
+            </div>
+            <div class="menu">
+                <img src="healthy-menu.jpg" alt="Healthy Menu" class="menu-img">
+                <h2>HEALTHY MENU</h2>
+                <p><strong>Monday</strong><br>Apricot Salad, Beef Boneless Stir Fried...</p>
+                <!-- Add remaining days -->
+            </div>
+        </div>
+        <div class="pizza-menu">
+            <img src="pizza.jpg" alt="Pizza Menu" class="menu-img">
+            <h2>PIZZA MENU</h2>
+            <p>Chicken Supreme + Pasta + Drink - <strong>Monday</strong></p>
+            <!-- Add remaining days -->
+        </div>
+    </div>
+</body>
+</html>
+
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f8f8f8;
+}
+.container {
+    width: 80%;
+    margin: auto;
+}
+header {
+    padding: 20px;
+}
+.info {
+    display: flex;
+    justify-content: space-between;
+}
+.menu-sections {
+    display: flex;
+    justify-content: space-between;
+}
+.menu, .pizza-menu {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    width: 30%;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+.menu-img {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 10px;
+}

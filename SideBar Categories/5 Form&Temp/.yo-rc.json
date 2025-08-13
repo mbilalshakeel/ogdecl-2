@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "form-temp-sol",
+    "libraryId": "0deed5fb-d25b-4c08-8c00-ac40a13d1080",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "Form&Temp-sol",
+    "solutionShortDescription": "Form&Temp-sol description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

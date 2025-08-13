@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.9.1"
+    },
+    "version": "1.17.3",
+    "libraryName": "calender-events",
+    "libraryId": "5ce68fcd-9eaf-4a66-a133-ccd0cec4aca6",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "calender-events",
+    "solutionShortDescription": "calender-events description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

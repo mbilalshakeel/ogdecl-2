@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "calender-events-client-side-solution",
+    "id": "5ce68fcd-9eaf-4a66-a133-ccd0cec4aca6",
+    "version": "6.3.1.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.17.3"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "calender-events description"
+      },
+      "longDescription": {
+        "default": "calender-events description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "calender-events Feature",
+        "description": "The feature that activates elements of the calender-events solution.",
+        "id": "9f986995-5425-48f9-bac4-f516a12a6d29",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/calender-events.sppkg"
+  }
+}

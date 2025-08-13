@@ -1,0 +1,75 @@
+.wellsDrilledWP-container {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.wellsDrilledWP-title {
+  color: #009fef;
+  margin: 18px 0 13px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.wellsDrilledWP-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wellsDrilledWP-item {
+  align-items: center;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, .1);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-bottom: 10px;
+  padding: 11px;
+  transition: background-color .3s ease;
+}
+
+.wellsDrilledWP-item:hover {
+  background-color: #dfdcdc;
+}
+
+.wellsDrilledWP-text {
+  color: #0494DD;
+  font-size: 13px;
+  text-align: left;
+}
+
+.wellsDrilledWP-date {
+  color: rgb(119, 119, 119);
+  font-size: 13px;
+  text-align: center;
+}
+
+.wellsDrilledWP-empty {
+  text-align: right;
+}
+
+.wellsDrilledWP-error {
+  color: #ff0000;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .wellsDrilledWP-item {
+    grid-template-columns: 1fr; /* Stack columns on smaller screens */
+    text-align: center;
+  }
+
+  .wellsDrilledWP-text, .wellsDrilledWP-date, .wellsDrilledWP-empty {
+    margin-bottom: 10px;
+  }
+
+  .wellsDrilledWP-date {
+    text-align: center;
+  }
+}

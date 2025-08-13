@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.Poster-slider-wrapper {
+  display: flex;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.Poster-slider-item {
+  display: none; /* Hide all slides by default */
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+
+.Poster-slider-item.active {
+  display: block; /* Show the active slide */
+}
+
+.Poster-slider-item img {
+  border-radius: 8px;
+  height: 60%;
+  margin-bottom: 10px;
+  object-fit: cover;
+  position: absolute;
+  right: 4%;
+  top: 32%;
+  width: 21%;
+}
+
+.Poster-slider-content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  z-index: 1;
+}
+
+.Poster-slider-texts {
+  margin-left: 29px;
+  margin-top: 126px;
+  color: white;
+}
+
+.Poster-slider-text {
+  border-radius: 5px;
+  color: #fff;
+  flex: 1;
+  font-family: Poppins;
+  height: 163px;
+  margin-left: 12px;
+  margin-top: 8%;
+  padding: 23px;
+  width: 65%;
+}
+
+.Poster-slider-title {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.Poster-slider-description {
+  margin: 10px 0;
+  font-size: 12px;
+  overflow: hidden;
+  font-family: 'Poppins';
+}
+
+.weather-item {
+  align-items: center;
+  display: flex;
+  font-size: 10px;
+  margin-right: 20px;
+  font-weight: 700;
+}
+
+.Poster-slider-image {
+  align-items: center;
+  display: flex;
+  margin: 28px;
+}
+
+.Poster-slider-image img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.slider-footer {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.slider-footer-text {
+  font-size: 1.2em;
+  color: #fff;
+  font-weight: bold;
+}
+
+.Poster-sidebar {
+  background: linear-gradient(90deg, #004469 0, rgba(0, 135, 207, .6));
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+  position: relative;
+  width: 100%;
+  font-family: 'Poppins';
+  height: 270%;
+}
+
+.date-time-container {
+  align-items: flex-end;
+  border-radius: 10px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  position: absolute;
+  right: 13px;
+  top: 3px;
+  margin-right: 20px;
+}
+
+.date-time-content {
+  display: flex;
+  align-items: center;
+}
+
+#city-time {
+  display: flex;
+  align-items: center;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+}
+
+#current-time, #current-city, #current-city-2, #current-date {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}
+
+.fa-clock-o {
+  font-size: 24px;
+  color: white;
+}
+
+.weather-text {
+  color: white;
+}
+
+.weather-container {
+  align-items: center;
+  border-radius: 5px;
+  display: flex;
+  left: 10px;
+  padding: 10px;
+  position: absolute;
+  top: 10px;
+}
+
+.weather-item:last-child {
+  margin-right: 0;
+}
+
+.weather-icon {
+  width: 30px;
+  height: 30px;
+  margin-right: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .Poster-slider-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .Poster-slider-item img {
+    width: 30%;
+    top: 20%;
+  }
+  .Poster-slider-text {
+    width: 80%;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .Poster-slider-item img {
+    width: 40%;
+  }
+  .Poster-slider-title {
+    font-size: 1.2em;
+  }
+  .Poster-slider-description {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Poster-slider-wrapper {
+    height: auto;
+  }
+  .Poster-slider-item img {
+    width: 60%;
+    position: static;
+  }
+  .Poster-slider-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .Poster-slider-text {
+    width: 90%;
+    padding: 10px;
+  }
+  
+}

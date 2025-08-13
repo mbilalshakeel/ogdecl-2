@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "industry-acts",
+    "libraryId": "afdd60e3-c83f-4a39-9e9b-4905441c5e41",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "IndustryActs",
+    "solutionShortDescription": "IndustryActs description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

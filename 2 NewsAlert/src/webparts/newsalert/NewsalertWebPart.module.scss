@@ -1,0 +1,73 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.NAnewsalertWP {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffe6e6;
+  border-radius: 10px;
+  padding: 15px 25px;
+  font-family: 'Poppins', sans-serif;
+
+ // width: 90%; /* Responsive width */
+  margin: 0 auto; /* Center the web part */
+  box-sizing: border-box; /* Include padding in width/height */
+}
+
+.NAalertContent {
+  display: flex;
+  align-items: center;
+  overflow: hidden; /* Prevent content from overflowing */
+  width: 100%; /* Ensure it doesn't exceed parent width */
+}
+
+.NAnewsiconwp {
+  color: #ff4c4c;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.NAnewstextwp {
+  color: #ff4c4c;
+  font-weight: bold;
+  margin-right: 5px;
+  width: 150px;
+}
+
+.NAnewsalertMarquee {
+  overflow: hidden;
+  position: relative;
+  white-space: nowrap;
+  width: 100%; /* Ensure it spans the entire container */
+}
+
+.NAmarqueeContent {
+  display: inline-block; /* Ensure content scrolls as a single block */
+  white-space: nowrap; /* Prevent line breaks */
+  animation: NAMarqueeScroll 50s linear infinite; /* Continuous scrolling effect */
+}
+
+@keyframes NAMarqueeScroll {
+  from {
+    transform: translateX(0); /* Start at the initial position */
+  }
+  to {
+    transform: translateX(-50%); /* Scroll to the end of the first set */
+  }
+}
+
+.NAsingleAlert {
+  padding: 0 50px; /* Add spacing between alerts */
+  display: inline-block; /* Align items horizontally */
+}
+
+.NAnewsalerttext {
+  color: #333;
+  font-size: 12px;
+  text-align: center;
+}
+
+.NAseparator {
+  color: #ff4c4c;
+  font-weight: bold;
+  padding: 0 10px;
+}

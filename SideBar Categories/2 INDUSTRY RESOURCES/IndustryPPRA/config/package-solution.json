@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "industry-ppra-client-side-solution",
+    "id": "c86c4599-7d4f-4707-a8ad-f9a26f6e6684",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "industryPPRA description"
+      },
+      "longDescription": {
+        "default": "industryPPRA description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "industry-ppra Feature",
+        "description": "The feature that activates elements of the industry-ppra solution.",
+        "id": "cf3a4699-9dc1-45f6-b384-e6a5fc603dba",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/industry-ppra.sppkg"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "ogdcl-quick-link",
+    "libraryId": "54c40dcd-2c87-4064-9bff-b43ac2579242",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "ogdcl QuickLink",
+    "solutionShortDescription": "ogdcl QuickLink description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

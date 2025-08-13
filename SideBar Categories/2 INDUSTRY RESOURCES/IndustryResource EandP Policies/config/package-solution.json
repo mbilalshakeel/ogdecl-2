@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "industry-e-p-polices-client-side-solution",
+    "id": "d4800b4c-8752-4160-8c18-6c6e73ef6e57",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "industryE&PPolices description"
+      },
+      "longDescription": {
+        "default": "industryE&PPolices description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "industry-e-p-polices Feature",
+        "description": "The feature that activates elements of the industry-e-p-polices solution.",
+        "id": "4de55081-7468-496d-9960-44a65dee7b74",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/industry-e-p-polices.sppkg"
+  }
+}

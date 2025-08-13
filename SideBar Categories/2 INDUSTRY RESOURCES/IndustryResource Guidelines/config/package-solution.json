@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "industry-guideline-client-side-solution",
+    "id": "e20503e5-35f6-401d-aab8-abd0f6c1cb5f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "IndustryGuideline description"
+      },
+      "longDescription": {
+        "default": "IndustryGuideline description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "industry-guideline Feature",
+        "description": "The feature that activates elements of the industry-guideline solution.",
+        "id": "201603e9-11b7-4866-ba42-10f7c8161e89",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/industry-guideline.sppkg"
+  }
+}

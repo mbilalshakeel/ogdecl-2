@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "exploration-sol-client-side-solution",
+    "id": "b2e527df-2ee7-491b-b51d-fed20b428bc0",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Exploration-Sol description"
+      },
+      "longDescription": {
+        "default": "Exploration-Sol description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "exploration-sol Feature",
+        "description": "The feature that activates elements of the exploration-sol solution.",
+        "id": "1cd77516-f6e4-4475-aa75-2419a91d0dd3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/exploration-sol.sppkg"
+  }
+}

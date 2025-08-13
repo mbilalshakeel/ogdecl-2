@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.quickAppsWebPart {
+  
+  .quickContainer {
+    width: 100%;
+    display: flex;
+    gap: 0%; /* Ye line gap barhane ke liye */
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.quickIconItem {
+  justify-content: center;
+  position: relative;
+  background: #EAF5FD;
+  align-items: center;
+  border: 1px solid;
+  border-color: #0494dd;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  font-family: Poppins, sans-serif;
+ 
+  justify-content: space-between;
+  padding: 10px 3px;
+  text-align: center;
+  width: 11%;
+  transition: all 0.3s ease;
+  margin: 5px; /* Is line se icon ke darmiyan space add ho jaye ga */
+}
+
+
+
+
+  .quickIconImage {
+    height: 35px;
+    width: 35px;
+    margin-top: auto;
+    margin-bottom: 9px;
+    display: flex;
+  }
+
+  .quickTextlink {
+    text-align: center;
+    text-decoration: none;
+    font-size: 9px;
+    font-family: 'Poppins', sans-serif;
+    color: #000;
+    transition: color 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    word-break: break-all;
+  }
+
+  .quickTextlink:hover {
+    color: #0494DD;
+  }
+  
+  .quickIconItem:hover {
+    color: #0494dd;
+    box-shadow: 0 0 5px #0494dd;
+    text-shadow: 0 0 5px #0494dd;
+  }
+
+
+ :global(.disabled-link) {
+  background-color: #f7f7f7 !important;
+  border-color: #bbb !important;
+  color: #999 !important;
+  pointer-events: none;
+  opacity: 1; /* Full visible but faded design */
+  filter: grayscale(100%);
+  
+  .quickTextlink {
+    color: #999 !important;
+  }
+
+  .quickIconImage {
+    opacity: 0.5;
+  }
+
+  &:hover {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}
+
+  
+
+
+
+
+  
+  /* Responsive adjustments */
+  @media (max-width: 1024px) {
+    .quickIconItem {
+      width: 20%;
+      height: 80px;
+    }
+    
+    .quickTextlink {
+      font-size: 9px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .quickIconItem {
+      width: 30%;
+      height: 90px;
+    }
+    
+    .quickTextlink {
+      font-size: 8px;
+    }
+
+    .quickContainer {
+      gap: 2%; /* Adjust the gap for smaller screens */
+    }
+  }
+
+  @media (max-width: 480px) {
+    .quickIconItem {
+      width: 45%;
+      height: 100px;
+      padding: 8px 2px; /* Adjust padding for better spacing */
+    }
+    
+    .quickTextlink {
+      font-size: 7px;
+    }
+
+    .quickIconImage {
+      width: 35px;
+      height: 35px;
+    }
+
+    .quickContainer {
+      gap: 3%; /* Increase gap for more space between items */
+    }
+  }
+}

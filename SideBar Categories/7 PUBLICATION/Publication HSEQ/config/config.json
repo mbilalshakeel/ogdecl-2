@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "hse-qnews-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hseQnews/HseQnewsWebPart.js",
+          "manifest": "./src/webparts/hseQnews/HseQnewsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HseQnewsWebPartStrings": "lib/webparts/hseQnews/loc/{locale}.js"
+  }
+}

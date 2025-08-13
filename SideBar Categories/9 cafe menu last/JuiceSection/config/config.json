@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "juice-section-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/juiceSection/JuiceSectionWebPart.js",
+          "manifest": "./src/webparts/juiceSection/JuiceSectionWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "JuiceSectionWebPartStrings": "lib/webparts/juiceSection/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,112 @@
+.resource-section {
+    width: 100%;
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    width: 98%; /* Adjusted width to fill more of the available space */
+    margin: auto;
+    padding: 20px;
+}
+
+
+h2.industry-heading {
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    color: #706b6b;
+}
+
+p.sections-titles {
+    color: #0494dd;
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin-left: 3%;
+}
+
+.block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #eaf5fd;
+    border: 1px solid #0494dd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    height: 80%;
+    justify-content: flex-start;
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+}
+
+.block:hover {
+    /* background: #d4e9fc; */
+    color: #0494DD;
+    box-shadow: 0 0 5px #0494DD;
+    text-shadow: 0 0 5px #0494DD;
+}
+
+.block img {
+    height: 35px;
+    width: 35px;
+    margin-bottom: 5px;
+    flex-shrink: 0;
+}
+
+.block p {
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    color: #333;
+    display: -webkit-box;
+    display: box;
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    margin: 0;
+    margin-top: 10%;
+    overflow: hidden;
+    text-align: center;
+    word-break: break-all;
+}
+
+.see-more-btn {
+    background-color: #0494dd;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    font-size: 12px;
+    margin-left: 89.3%;
+    padding: 4px 12px;
+    transition: background-color .3s;
+}
+
+.see-more-btn:hover {
+    background-color: #0384bc;
+}
+
+
+@media (max-width: 1200px) {
+    .container {
+        grid-template-columns: repeat(5, 1fr); /* 5 columns */
+    }
+}
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: repeat(4, 1fr); /* 4 columns */
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    }
+}
+

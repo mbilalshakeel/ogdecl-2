@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "industry-e-p-rules-client-side-solution",
+    "id": "b49d8a92-e0ac-4f79-a978-86e04f845675",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "IndustryE&PRules description"
+      },
+      "longDescription": {
+        "default": "IndustryE&PRules description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "industry-e-p-rules Feature",
+        "description": "The feature that activates elements of the industry-e-p-rules solution.",
+        "id": "95986904-0837-4ab8-9233-6c09a00c0a18",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/industry-e-p-rules.sppkg"
+  }
+}

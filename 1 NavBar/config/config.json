@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "side-bar-landing-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/sideBarLanding/SideBarLandingWebPart.js",
+          "manifest": "./src/webparts/sideBarLanding/SideBarLandingWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SideBarLandingWebPartStrings": "lib/webparts/sideBarLanding/loc/{locale}.js"
+  }
+}

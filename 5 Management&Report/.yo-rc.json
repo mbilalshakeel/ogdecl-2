@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "management-and-report",
+    "libraryId": "67b4fc3c-deba-4f95-b730-ad22782af8fb",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "ManagementAndReport",
+    "solutionShortDescription": "ManagementAndReport description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

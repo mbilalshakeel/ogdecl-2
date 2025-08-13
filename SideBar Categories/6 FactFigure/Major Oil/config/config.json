@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "major-oil-fact-and-figure-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/majorOilFactAndFigure/MajorOilFactAndFigureWebPart.js",
+          "manifest": "./src/webparts/majorOilFactAndFigure/MajorOilFactAndFigureWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MajorOilFactAndFigureWebPartStrings": "lib/webparts/majorOilFactAndFigure/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "talash-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/talash/TalashWebPart.js",
+          "manifest": "./src/webparts/talash/TalashWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "TalashWebPartStrings": "lib/webparts/talash/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,78 @@
+.newsalertWP {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.heading-p {
+    font-size: 13px;
+}
+
+.alertTitle {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    /* Space below title */
+}
+
+.alertList {
+    list-style-type: none;
+    /* Removes bullet points */
+    padding: 0;
+    /* Removes default padding */
+    margin: 0;
+    /* Removes default margin */
+}
+
+.alertItem {
+    align-items: center;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .1);
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 11px;
+    /* padding: 15px 15px; */
+    padding: 11px;
+    transition: background-color .3s ease;
+}
+
+.alertItem:hover {
+    background-color: #dfdcdc;
+    /* Light gray background on hover */
+}
+
+.newstextwp {
+    color: #0494DD;
+    flex-grow: 1;
+    font-size: 13px;
+}
+
+.alertDate {
+    color: rgb(119, 119, 119);
+    /* Style the alert date */
+    font-size: 12px;
+    /* Adjust font size for date */
+}
+
+.newsalerttext {
+    text-align: center;
+    /* Center align error messages */
+    font-size: 14px;
+    /* Font size for error messages */
+}
+
+.activities {
+    border-radius: 10px;
+    font-family: Poppins, sans-serif;
+    /* padding-left: 22px; */
+    font-size: 18px;
+}
+
+h5.majorheading {
+    margin: 18px 0 13px;
+    color: #009fef;
+    width: 100%;
+    font-family: Poppins, sans-serif;
+}

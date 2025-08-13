@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "hse-qnews",
+    "libraryId": "4ec157e7-586f-481c-a28c-6fbbc30a1e6e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "HSEQnews",
+    "solutionShortDescription": "HSEQnews description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

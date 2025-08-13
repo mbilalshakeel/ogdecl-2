@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "major-oil",
+    "libraryId": "80f131e6-c3d3-4339-8ab7-0e3d6943b4b8",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "MajorOil",
+    "solutionShortDescription": "MajorOil description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

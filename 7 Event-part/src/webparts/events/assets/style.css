@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.calendar-container {
+    margin-top: -20%;
+    
+    border-radius: 10px;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, .1);
+    font-family: Poppins;
+    font-size: 18px;
+    /* margin: 0px 0px; */
+    overflow: hidden;
+    width: 100%;
+}
+
+.event-header {
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 10px;
+}
+
+h1.event-title {
+    margin-bottom: 10px;
+    color: #0494dd;
+    font-size: 16px;
+}
+
+.calendar-header {
+    border-radius: 5px;
+    align-items: center;
+    background-color: #0494dd;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px;
+}
+
+.calendar-header h2 {
+    font-size: 75%;
+}
+.event-date {
+    background-color: #C9E8FF !important;
+    color: white;
+  }
+
+  .event-day {
+    background-color: #C9E8FF; 
+    color: white; 
+  }
+  /* .today {
+    border: 10px #C9E8FF; 
+  } */
+
+.next-btn, .prev-btn {
+    align-items: center;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    font-size: 100%;
+    justify-content: center;
+    transition: background-color .1s, color .1s;
+    width: 50px;
+}
+
+.prev-btn:hover, .next-btn:hover {
+    background-color: white;
+    color: #0494DD; /* Change text color on hover */
+    border-radius: 50%; /* Maintain circular shape on hover */
+    width: 12%;
+}
+
+.calendar {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.calendar th, .calendar td {
+    border: 1px solid #C9E8FF;
+    padding: 0px;
+}
+
+.calendar th {
+    color: #0494DD;
+    background-color: #C9E8FF;
+    font-size: 13px;
+}
+
+.calendar td a {
+    font-size: 12px;
+    color: #0494dd;
+    text-decoration: none;
+}
+
+.calendar-date {
+    color: #4D4D4D;
+    font-size: 12px;
+    cursor: pointer; 
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+}
+
+.calendar-date.today {
+    background-color: #0494DD;
+    color: white;
+}
+
+
+
+.calendar-date:hover {
+    background-color: #0494DD;
+    color: white;
+}
+
+ 
+@media (max-width: 480px) {
+    .calendar-header h2 {
+        font-size: 1.2em;
+    }
+ 
+    .prev-btn, .next-btn {
+        font-size: 1.2em;
+    }
+ 
+    .calendar th, .calendar td {
+        padding: 8px;
+    }
+ 
+    .calendar-date {
+        cursor: pointer; 
+        width: 20px;
+        height: 20px;
+        line-height: 20px;
+    }
+
+    
+}
+ 
+/* Media Query for iPad Pro */
+@media (max-width: 1024px) and (min-width: 768px) {
+    .calendar-container {
+        width: 95%; /* Slightly adjust width for iPad Pro */
+        margin-top: 15%; /* Set margin-top to 15% for iPad Pro */
+    }
+ 
+    .calendar-header h2 {
+        font-size: 1.6em; /* Adjust the font size */
+    }
+ 
+    .calendar th, .calendar td {
+        padding: 8px; /* Reduce padding for smaller screens */
+    }
+ 
+    .calendar-date {
+        width: 28px;
+        height: 28px;
+        line-height: 28px; /* Adjust size for dates */
+    }
+ 
+    .prev-btn, .next-btn {
+        width: 45px; /* Adjust button size */
+    }
+}

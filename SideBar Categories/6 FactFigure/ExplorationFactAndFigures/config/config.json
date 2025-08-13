@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "exploration-fact-and-figures-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/explorationFactAndFigures/ExplorationFactAndFiguresWebPart.js",
+          "manifest": "./src/webparts/explorationFactAndFigures/ExplorationFactAndFiguresWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ExplorationFactAndFiguresWebPartStrings": "lib/webparts/explorationFactAndFigures/loc/{locale}.js"
+  }
+}

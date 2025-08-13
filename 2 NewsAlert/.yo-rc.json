@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.9.1"
+    },
+    "version": "1.17.3",
+    "libraryName": "news-alert",
+    "libraryId": "cd90f167-0ba3-4bf1-ac2f-0e497492f52b",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "news-alert",
+    "solutionShortDescription": "news-alert description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

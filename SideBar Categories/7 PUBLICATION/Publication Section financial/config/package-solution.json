@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "publication-sol-client-side-solution",
+    "id": "d64b3ead-91fd-4d8b-a295-0600826e1bc8",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Publication-Sol description"
+      },
+      "longDescription": {
+        "default": "Publication-Sol description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "publication-sol Feature",
+        "description": "The feature that activates elements of the publication-sol solution.",
+        "id": "fd6958bf-9892-40eb-aa15-23a7b81f6654",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/publication-sol.sppkg"
+  }
+}

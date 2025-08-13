@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.appsheading {
+  
+      width: 100%;
+      color: #0494dd;
+      font-size: 16px;
+      font-weight: 700;
+      
+  }
+
+  .appsContainer {
+    -ms-flex-pack: center;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    gap: 3%;
+    height: 192px;
+    justify-content: center;
+    margin-top: -35px;
+    width: 100%;
+  }
+  
+
+  /* Individual icon styles */
+  .appsIconItem {
+   
+    margin-top: 3%;
+    text-align: center;
+    width: 30%;
+    margin-bottom: 3%;
+}
+// .appsIconItem:hover {
+//   transform: translateY(-5px);
+//   box-shadow: 0 6px 12px rgba(0, 0, 0, 0);
+// }
+// .appsIconItem:hover {
+// color: #0494dd;
+// box-shadow: 0 0 5px #0494dd;
+// text-shadow: 0 0 5px #0494dd;
+// }
+// .appsIconItem:hover {
+// color: #0494DD;
+// }
+
+  .appsIconImage {
+    display: block;
+    /* height: 20%; */
+    margin: 0 auto;
+    padding-bottom: 1%;
+    width: 40%;
+}
+
+  .appsIcontext {
+    font-weight: 500;
+    color: #4D4D4D;
+    font-size: 11px;
+    margin-top: 2%;
+    padding-top: 5px;
+}
+  .appsTextlink {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.0vw;
+    display: block;
+    margin-top: 1%; /* Margin above text link */
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+
+    &:hover {
+      color: #0494DD !important;
+    }
+  }
+
+  /* Adjusted See More button */
+  .appsSeemore {
+    justify-content: end;
+    margin-top: 0;
+    font-size: inherit;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .appsLinkseemore {
+    text-decoration: none;
+  }
+
+  .appsSeemoretext {
+    color: #0494dd;
+    font-family: Poppins;
+    font-size: 11px;
+    padding-left: 160%;
+    text-decoration: none;
+}
+  // /* Responsive adjustments */
+  // @media (max-width: 1200px) {
+  //   .appsIconItem {
+  //     flex-basis: calc(33.33% - 3%); /* Adjust for larger screens */
+  //   }
+  //   .appsSeemore {
+  //     margin-left: 30%; /* Adjusted for larger screens */
+  //   }
+  // }
+
+  // @media (max-width: 992px) {
+  //   .appsIconItem {
+  //     flex-basis: calc(50% - 4%); /* 2 icons per row */
+  //   }
+  //   .appsSeemore {
+  //     margin-left: 20%; /* Adjusted for medium screens */
+  //   }
+  // }
+
+  // @media (max-width: 768px) {
+  //   .appsIconItem {
+  //     flex-basis: calc(50% - 4%); /* 1 icon per row */
+  //   }
+  //   .appsSeemore {
+  //     margin-left: auto;
+  //     margin-right: auto;
+  //     text-align: center;
+  //   }
+  // }
+
+  // @media (max-width: 576px) {
+  //   .appsIconImage {
+  //     height: 7%;
+  //     width: 7%;
+  //   }
+  //   .appsTextlink {
+  //     font-size: 3%;
+  //   }
+  // }
+
+  /* Ensure icon color on hover */
+  // .appsIconImage:hover {
+  //   filter: brightness(0) saturate(100%) invert(60%) sepia(21%) saturate(4661%) hue-rotate(183deg) brightness(91%) contrast(89%) !important;
+  // }
+

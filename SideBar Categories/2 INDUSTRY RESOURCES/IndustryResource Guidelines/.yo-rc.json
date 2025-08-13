@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "industry-guideline",
+    "libraryId": "e20503e5-35f6-401d-aab8-abd0f6c1cb5f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "IndustryGuideline",
+    "solutionShortDescription": "IndustryGuideline description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

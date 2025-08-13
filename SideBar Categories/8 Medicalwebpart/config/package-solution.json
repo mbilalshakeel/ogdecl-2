@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "medicalpart-client-side-solution",
+    "id": "3f3e7909-7501-4109-80d5-56a0cc16b38a",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "medicalpart description"
+      },
+      "longDescription": {
+        "default": "medicalpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "medicalpart Feature",
+        "description": "The feature that activates elements of the medicalpart solution.",
+        "id": "d9cbe798-e7bb-4384-8c7c-f687b7a18202",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/medicalpart.sppkg"
+  }
+}

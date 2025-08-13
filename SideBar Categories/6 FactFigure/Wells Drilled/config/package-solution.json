@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "wells-drilled-client-side-solution",
+    "id": "f84af1f9-fb34-4c94-891a-d421666c4497",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "WellsDrilled description"
+      },
+      "longDescription": {
+        "default": "WellsDrilled description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "wells-drilled Feature",
+        "description": "The feature that activates elements of the wells-drilled solution.",
+        "id": "1f3b957d-b4c5-4fa3-9392-7f6ec7814fbd",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/wells-drilled.sppkg"
+  }
+}

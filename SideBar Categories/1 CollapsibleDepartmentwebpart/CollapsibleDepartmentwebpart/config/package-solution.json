@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "collapsible-departmentwebpart-client-side-solution",
+    "id": "ba3ff41c-a9fd-4f9c-b831-1304890ab30b",
+    "version": "1.2.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.17.3"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "collapsible-departmentwebpart description"
+      },
+      "longDescription": {
+        "default": "collapsible-departmentwebpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "collapsible-departmentwebpart Feature",
+        "description": "The feature that activates elements of the collapsible-departmentwebpart solution.",
+        "id": "16846934-95bb-4a77-bcc2-7adf9eba0081",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/collapsible-departmentwebpart.sppkg"
+  }
+}

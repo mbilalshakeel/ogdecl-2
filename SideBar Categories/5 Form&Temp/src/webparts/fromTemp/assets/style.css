@@ -1,0 +1,107 @@
+.formtemp-resource-section {
+    width: 100%;
+}
+
+.formtemp-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    width: 98%;
+    margin: auto;
+    padding: 20px;
+}
+
+h2.formtemp-industry-heading {
+    font-family: Poppins, sans-serif;
+    font-size: 24px;
+}
+
+p.formtemp-sections-titles {
+    color: #0494dd;
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin-left: 3%;
+}
+
+.formtemp-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #eaf5fd;
+    border: 1px solid #0494dd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    height: 80%;
+    justify-content: flex-start;
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+}
+
+.formtemp-block:hover {
+    color: #0494DD;
+    box-shadow: 0 0 5px #0494DD;
+    text-shadow: 0 0 5px #0494DD;
+}
+
+.formtemp-block img {
+    height: 45px;
+    width: 45px;
+    margin-bottom: 5px;
+    flex-shrink: 0;
+}
+
+.formtemp-block p {
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    color: #333;
+    display: -webkit-box;
+    display: box;
+    font-family: Poppins, sans-serif;
+    font-size: 9px;
+    margin: 0;
+    margin-top: 10%;
+    overflow: hidden;
+    word-break: break-all;
+    text-align: center;
+}
+
+.formtemp-see-more-btn {
+    background-color: #0494dd;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    font-size: 12px;
+    margin-left: 91.3%;
+    padding: 4px 12px;
+    transition: background-color .3s;
+}
+
+.formtemp-see-more-btn:hover {
+    background-color: #0384bc;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+    .formtemp-container {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .formtemp-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .formtemp-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

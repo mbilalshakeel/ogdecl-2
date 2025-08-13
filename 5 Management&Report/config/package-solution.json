@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "management-and-report-client-side-solution",
+    "id": "67b4fc3c-deba-4f95-b730-ad22782af8fb",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "ManagementAndReport description"
+      },
+      "longDescription": {
+        "default": "ManagementAndReport description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "management-and-report Feature",
+        "description": "The feature that activates elements of the management-and-report solution.",
+        "id": "2a2e89f9-d9cb-4e7d-9502-b3f2e3aa8b4f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/management-and-report.sppkg"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "news-alert-client-side-solution",
+    "id": "cd90f167-0ba3-4bf1-ac2f-0e497492f52b",
+    "version": "7.1.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.17.3"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "news-alert description"
+      },
+      "longDescription": {
+        "default": "news-alert description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "news-alert Feature",
+        "description": "The feature that activates elements of the news-alert solution.",
+        "id": "436cf041-9de8-43b9-bd1a-0847e0ed8e22",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/news-alert.sppkg"
+  }
+}

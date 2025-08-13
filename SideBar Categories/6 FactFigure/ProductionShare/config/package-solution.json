@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "production-share-client-side-solution",
+    "id": "ca2d1fa3-b5e8-4ffe-880c-5b35ef4e0928",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.17.3"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "ProductionShare description"
+      },
+      "longDescription": {
+        "default": "ProductionShare description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "production-share Feature",
+        "description": "The feature that activates elements of the production-share solution.",
+        "id": "a5519be9-ad6c-491a-9a7d-0aa86eaa5bec",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/production-share.sppkg"
+  }
+}

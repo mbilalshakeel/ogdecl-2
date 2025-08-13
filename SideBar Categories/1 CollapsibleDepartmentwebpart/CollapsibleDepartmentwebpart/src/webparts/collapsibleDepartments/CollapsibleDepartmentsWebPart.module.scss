@@ -1,0 +1,82 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+p {
+  margin-bottom: 15px;
+  text-align: justify; /* Added justify for paragraphs */
+}
+
+.collapsibleList, .subCollapsibleList, .thirdCollapsibleList {
+  list-style-type: none;
+  padding: 0;
+}
+
+.collapsible {
+  background-color: #0078d4e0;
+  color: white;
+  cursor: pointer;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  text-align: justify; /* Added justify text-align */
+  outline: none;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+.collapsible:hover {
+  background-color: #005a9e;
+}
+
+.active {
+  background-color: #005a9e;
+}
+
+.content {
+  padding: 10px;
+  display: none;
+  overflow: hidden;
+  background-color: #f1f1f1;
+  border-left: 3px solid #0078d4;
+}
+
+.subCollapsibleList {
+  padding-left: 20px;
+}
+
+.thirdCollapsibleList {
+  padding-left: 30px;
+}
+
+.EWPcrewtable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.EWPcrewtable th, .EWPcrewtable td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: left; /* Align text to left for th and td */
+}
+
+.EWPcrewtable th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.EWPcrewtable td {
+  text-align: justify; /* Justify text in td if it contains block-level elements like paragraphs */
+}
+
+.EWPcrewtable td p {
+  text-align: justify; /* Justify text inside paragraphs in table cells */
+}

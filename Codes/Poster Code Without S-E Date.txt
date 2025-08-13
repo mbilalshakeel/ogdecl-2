@@ -1,0 +1,455 @@
+------------------------------ts------------------------------------
+
+import { BaseClientSideWebPart } from '@microsoft/sp-webpart-base';
+import { SPHttpClient, SPHttpClientResponse } from '@microsoft/sp-http';
+import './assets/Style.css';
+
+export interface IPosterWebPartProps {
+  description: string;
+}
+
+export interface ISliderItem {
+  Title: string;
+  Description: string;
+  ImagePath: string;
+}
+
+export default class PosterWebPart extends BaseClientSideWebPart<IPosterWebPartProps> {
+
+  private renderDataContainerId: string = 'DiscoverySliderData';
+  private intervalId: number | undefined;
+
+  public render(): void {
+    const CityIcon: string = require('./assets/City.png');
+    const ClockIcon: string = require('./assets/Clock.png');
+    const WeatherTodayIcon: string = require('./assets/Today.png');
+    const WeatherTomorrowIcon: string = require('./assets/Tomorrow.png');
+    this.domElement.innerHTML = `
+      <div class="Poster-sidebar">
+        <div class="date-time-container">
+          <div class="date-time-content">
+            <img src="${CityIcon}" class="icon" alt="City Icon">
+            <div class="flex">
+              <div id="current-city"></div>
+              <span id="current-city-2">Pakistan</span>
+            </div>
+            <img src="${ClockIcon}" class="icon" alt="Clock Icon">
+            <div class="flex">
+              <div id="current-time"></div>
+              <div id="current-date"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="weather-container">
+          <div class="weather-item">
+            <img src="${WeatherTodayIcon}" class="weather-icon" alt="Today Icon">
+            <div class="weather-text">Today 34°C / 28°C</div>
+          </div>
+          <div class="weather-item">
+            <img src="${WeatherTomorrowIcon}" class="weather-icon" alt="Tomorrow Icon">
+            <div class="weather-text">Tomorrow 24°C / 20°C</div>
+          </div>
+        </div>
+
+        <div class="menu">
+          <div id="${this.renderDataContainerId}" class="discovery-slider-menu"></div>
+        </div>
+      </div>
+    `;
+
+    this._renderSlider();
+    this._updateDateTime();
+  }
+
+  private async _renderSlider(): Promise<void> {
+    try {
+      const sliderItems: ISliderItem[] = await this._getSliderItems('PosterList');
+      console.log('Fetched Slider Items:', sliderItems);
+
+      const dataElement: HTMLElement | null = this.domElement.querySelector(`#${this.renderDataContainerId}`);
+
+      if (dataElement !== null) {
+        const renderedHtml = this._renderSliderItems(sliderItems);
+        console.log('Rendered HTML:', renderedHtml);
+        dataElement.innerHTML = renderedHtml;
+        this._initializeSlider(sliderItems);
+      } else {
+        console.error(`Element with ID ${this.renderDataContainerId} not found.`);
+      }
+    } catch (error) {
+      console.error('Error fetching slider data: ', error);
+    }
+  }
+
+  private async _getSliderItems(listTitle: string): Promise<ISliderItem[]> {
+    const endpoint = `${this.context.pageContext.web.absoluteUrl}/_api/web/lists/getbytitle('${listTitle}')/items?$select=Title,Description,ImagePath`;
+
+    try {
+      const response: SPHttpClientResponse = await this.context.spHttpClient.get(endpoint, SPHttpClient.configurations.v1);
+      if (response.ok) {
+        const data = await response.json();
+        console.log('Fetched slider items:', data.value); // Debugging line
+        return data.value as ISliderItem[];
+      } else {
+        throw new Error(`Error fetching slider items: ${response.statusText}`);
+      }
+    } catch (error) {
+      console.error('Error fetching slider items:', error);
+      throw error;
+    }
+  }
+
+  private _renderSliderItems(items: ISliderItem[]): string {
+    let html = `<div class="Poster-slider-wrapper">`;
+
+    // Filter karenge sirf un items ko jisme ImagePath ho
+    const imageItems = items.filter(item => item.ImagePath);
+
+    imageItems.forEach((item) => {
+        const imageUrl = item.ImagePath; // Use the full URL as it's already provided in the list
+
+        html += `
+        <a href="#" style="text-decoration: none;">
+            <div class="Poster-slider-item image-slide">
+                <div class="Poster-slider-content">
+                    <img src="${imageUrl}" alt="${item.Title}">
+                </div>
+                <div class="Poster-slider-text">
+                    <h2>${item.Title}</h2>
+                    <p>${item.Description}</p>
+                </div>
+            </div>
+        </a>
+        `;
+    });
+
+    html += `</div>`;
+    return html;
+  }
+
+  private _initializeSlider(items: ISliderItem[]): void {
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let i: number;
+      let slides = document.getElementsByClassName("Poster-slider-item") as HTMLCollectionOf<HTMLElement>;
+
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1; }
+
+      slides[slideIndex - 1].style.display = "block";
+
+      setTimeout(showSlides, 6000); // Change slide every 6 seconds
+    }
+  }
+
+  private _updateDateTime(): void {
+    const cityElement: HTMLElement | null = this.domElement.querySelector('#current-city');
+    const timeElement: HTMLElement | null = this.domElement.querySelector('#current-time');
+    const dateElement: HTMLElement | null = this.domElement.querySelector('#current-date');
+
+    if (cityElement && timeElement && dateElement) {
+      const updateDateTime = () => {
+        const now = new Date();
+        const timeOptions: Intl.DateTimeFormatOptions = {
+          hour: 'numeric',
+          minute: 'numeric',
+          hour12: true
+        };
+        const dateOptions: Intl.DateTimeFormatOptions = {
+          month: 'short',
+          day: 'numeric',
+          year: 'numeric'
+        };
+
+        timeElement.textContent = now.toLocaleTimeString('en-US', timeOptions);
+        dateElement.textContent = now.toLocaleDateString('en-US', dateOptions);
+      };
+
+      updateDateTime();
+      setInterval(updateDateTime, 1000);
+
+      this._updateCity();
+    }
+  }
+
+  private _updateCity(): void {
+    const cityElement: HTMLElement | null = this.domElement.querySelector('#current-city');
+
+    if (cityElement) {
+      const apiUrl = 'https://ipinfo.io/json';
+
+      fetch(apiUrl)
+        .then(response => {
+          if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+          }
+          return response.json();
+        })
+        .then(data => {
+          const cityName = data.city;
+          cityElement.textContent = cityName;
+        })
+        .catch(error => {
+          console.error('Error fetching city:', error);
+          cityElement.textContent = `Error: ${error.message}`;
+        });
+    }
+  }
+
+  public dispose(): void {
+    if (this.intervalId !== undefined) {
+      clearInterval(this.intervalId);
+    }
+    super.dispose();
+  }
+}
+
+
+
+
+
+
+
+
+----------------------css-------------------------------------------
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.Poster-slider-wrapper {
+  display: flex;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.Poster-slider-item {
+  display: none; /* Hide all slides by default */
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+
+.Poster-slider-item.active {
+  display: block; /* Show the active slide */
+}
+
+.Poster-slider-item img {
+  border-radius: 8px;
+  height: 60%;
+  margin-bottom: 10px;
+  object-fit: cover;
+  position: absolute;
+  right: 4%;
+  top: 32%;
+  width: 21%;
+}
+
+.Poster-slider-content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  z-index: 1;
+}
+
+.Poster-slider-texts {
+  margin-left: 29px;
+  margin-top: 126px;
+  color: white;
+}
+
+.Poster-slider-text {
+  border-radius: 5px;
+  color: #fff;
+  flex: 1;
+  font-family: Poppins;
+  height: 163px;
+  margin-left: 12px;
+  margin-top: 8%;
+  padding: 23px;
+  width: 65%;
+}
+
+.Poster-slider-title {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.Poster-slider-description {
+  margin: 10px 0;
+  font-size: 12px;
+  overflow: hidden;
+  font-family: 'Poppins';
+}
+
+.weather-item {
+  align-items: center;
+  display: flex;
+  font-size: 10px;
+  margin-right: 20px;
+  font-weight: 700;
+}
+
+.Poster-slider-image {
+  align-items: center;
+  display: flex;
+  margin: 28px;
+}
+
+.Poster-slider-image img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.slider-footer {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.slider-footer-text {
+  font-size: 1.2em;
+  color: #fff;
+  font-weight: bold;
+}
+
+.Poster-sidebar {
+  background: linear-gradient(90deg, #004469 0, rgba(0, 135, 207, .6));
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+  position: relative;
+  width: 100%;
+  font-family: 'Poppins';
+  height: 270%;
+}
+
+.date-time-container {
+  align-items: flex-end;
+  border-radius: 10px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  position: absolute;
+  right: 13px;
+  top: 3px;
+  margin-right: 20px;
+}
+
+.date-time-content {
+  display: flex;
+  align-items: center;
+}
+
+#city-time {
+  display: flex;
+  align-items: center;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+}
+
+#current-time, #current-city, #current-city-2, #current-date {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}
+
+.fa-clock-o {
+  font-size: 24px;
+  color: white;
+}
+
+.weather-text {
+  color: white;
+}
+
+.weather-container {
+  align-items: center;
+  border-radius: 5px;
+  display: flex;
+  left: 10px;
+  padding: 10px;
+  position: absolute;
+  top: 10px;
+}
+
+.weather-item:last-child {
+  margin-right: 0;
+}
+
+.weather-icon {
+  width: 30px;
+  height: 30px;
+  margin-right: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .Poster-slider-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .Poster-slider-item img {
+    width: 30%;
+    top: 20%;
+  }
+  .Poster-slider-text {
+    width: 80%;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .Poster-slider-item img {
+    width: 40%;
+  }
+  .Poster-slider-title {
+    font-size: 1.2em;
+  }
+  .Poster-slider-description {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Poster-slider-wrapper {
+    height: auto;
+  }
+  .Poster-slider-item img {
+    width: 60%;
+    position: static;
+  }
+  .Poster-slider-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .Poster-slider-text {
+    width: 90%;
+    padding: 10px;
+  }
+  
+}

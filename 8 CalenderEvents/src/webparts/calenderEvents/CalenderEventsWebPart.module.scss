@@ -1,0 +1,107 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+
+.CEcalendarevents {
+    margin-top: -10%;
+    width: 100%; /* 100% of the parent container's width */
+    font-family: 'Poppins', sans-serif;
+}
+
+.CEcalendarevents h2 {
+    font-size: 15px;
+    color: #0494DD;
+    margin-bottom: 2%;
+}
+
+.CEevent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eef7ff;
+    padding: 1%;
+    border-radius: 10px;
+    margin-bottom: 3%;
+}
+
+.CEeventdate {
+    background-color: #cfe8ff;
+    padding: 2% 2%;
+    border-radius: 10px;
+    width: 40%;
+    margin: 1%;
+    text-align: center;
+}
+
+.CEeventdate span {
+    font-size: 60%;
+    font-weight: 600;
+    color: #0494DD;
+}
+
+.CEeventdetails {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Space out the text and the count */
+    width: 100%; /* Ensure the container takes up the full width */
+   // margin-left: 2%;
+    position: relative;
+}
+
+.CEeventdetails span {
+    font-size: 10px;
+    color: #0494DD;
+    padding-left: 3%;
+    flex-grow: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Truncate text with ellipsis */
+}
+
+.CEeventLink {
+    color: #0494DD; /* Set the link color */
+    text-decoration: none; /* Remove underline */
+    font-size: 11px; /* Match the event text font size */
+    white-space: nowrap; /* Prevent wrapping */
+}
+
+.CEeventLink:hover {
+    text-decoration: underline; /* Add underline on hover */
+}
+
+.CEeventCount {
+    font-size: 12px;
+    color: #0494DD;
+    margin-left: auto; /* Push the +1 to the far right */
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.CEeventarrow {
+    margin-left: auto;
+    font-size: 120%;
+    color: #0494DD;
+}
+
+.CEseeall {
+    text-align: right;
+    margin-top: 5%;
+    font-family: Arial, sans-serif;
+}
+
+.CEseeall a {
+    font-size: 90%;
+    color: #1e88e5;
+    text-decoration: none;
+}
+
+.CEseeall a:hover {
+    text-decoration: underline;
+}
+
+.CEerror-message {
+    color: red;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+}

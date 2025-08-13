@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "poster-sol-client-side-solution",
+    "id": "0984dcd8-7c05-4d0b-b9f0-b59099492993",
+    "version": "1.1.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Poster-Sol description"
+      },
+      "longDescription": {
+        "default": "Poster-Sol description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "poster-sol Feature",
+        "description": "The feature that activates elements of the poster-sol solution.",
+        "id": "a97306b6-70b3-40bf-8495-701b977f3179",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/poster-sol.sppkg"
+  }
+}

@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.nav-sidebar {
+    width: 280px;
+    height: auto; 
+    color: #333333;
+    padding: 20px;
+    box-sizing: border-box;
+    /*position: fixed;*/
+    top: 70px;
+    left: 0;
+    overflow: hidden; 
+    z-index: 1000; 
+}
+
+.nav-user-info {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.nav-user-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #007bff; 
+    color: #ffffff;
+}
+
+div#SideBarLandingPage {
+    padding-bottom: 22%;
+}
+
+.nav-user-name {
+    font-size: 14px;
+    color: #333;
+}
+
+.nav-sidebar::-webkit-scrollbar {
+    display: none; 
+}
+
+.nav-sidebar {
+    -ms-overflow-style: none;  
+    scrollbar-width: none; 
+}
+
+.nav-logo img {
+    display: block;
+    height: 81px;
+    width: 126px;
+    margin-left: 50px;
+    margin-top: -10.7%;
+}
+
+.nav-search-box {
+    margin-top: 20px;
+    background-color: #edf7ff;
+    display: none;
+}
+
+.nav-search-box form {
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    display: flex;
+    overflow: hidden;
+    height: 40px;
+    width: 240px;
+}
+
+.nav-search-box img.nav-icon-bg {
+    padding-left: 10px;
+    height: 18px;
+    width: 18px;
+}
+
+.nav-search-box input {
+    background-color: #edf7ff;
+    border: none;
+    color: #4d4d4d;
+    flex: 1;
+    font-family: Poppins;
+    font-size: 14px;
+    outline: none;
+    padding: 12px;
+}
+
+.nav-menu {
+    margin-top: 30px;
+    padding: 0;
+    list-style: none;
+    margin-top: 5%;
+}
+
+.nav-discovery-slider-item {
+    margin-bottom: 1%;
+    height: 50px;
+    width: 240px;
+}
+
+.nav-discovery-slider-box {
+    display: flex;
+    border: none;
+    border-radius: 4px;
+    padding: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.nav-discovery-slider-item:hover .nav-discovery-slider-box {
+    background-color: #DBF0FF;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-discovery-slider-title {
+    color: #333;
+    font-size: 14px;
+    margin-left: 10px; 
+    margin: 2px 21px;
+    font-family: 'Poppins';
+}
+
+.nav-discovery-slider-link {
+    font-size: 14px;
+    color: #16a085;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center; 
+}
+
+.nav-discovery-slider-link:hover {
+    color: #14a074;
+}
+
+@media (max-width: 768px) {
+    .nav-sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+        top: 0; 
+    }
+
+    .nav-search-box form {
+        width: 100%;
+    }
+    
+    .nav-discovery-slider-item {
+        width: auto;
+    }
+}

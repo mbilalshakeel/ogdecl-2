@@ -1,0 +1,155 @@
+/* Poppins Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* * {
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+.mediContainer {
+  border: 1.5px solid #0494dd;
+  background-color: #eaf5fd;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.mediMedicalTitle {
+  text-align: center;
+  color: #0494dd;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.mediSearchCityLabel {
+  color: #0494dd;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.mediSearchCityInput {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  color: #a19f9f;
+}
+
+.mediSelectCategoryTitle, .mediSelectCityTitle {
+  margin-top: 12px;
+  color: #0494dd;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.mediSelectCategoryTitle {
+  color: #0494dd;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.mediStyledDropdown {
+  font-size: 11px;
+  color: #978f8f;
+  margin-top: 1px;
+  width: 250px;
+  height: 31px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.mediDropdownContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.mediResultsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 20px;
+  color: #0494dd;
+}
+
+.mediCard {
+  border-radius: 12px;
+  margin-left: 1%;
+  margin-top: 5%;
+  border: 2px solid;
+  height: auto;
+  width: 40%;
+  background: white;
+}
+
+.mediCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mediCardHeader {
+  background: linear-gradient(135deg, #0494dd, #026aa7);
+  border-radius: 10px 10px 0 0;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 12px;
+  text-align: center;
+}
+
+/* Section headings ka color green */
+.mediHospitalSection h3,
+.mediLabSection h3,
+.mediSpecialistSection h3,
+.mediMedicalStoreSection h3 {
+  color: green;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* Card body text ka color black */
+.mediCardBody {
+  padding: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+  background: white;
+  border-radius: 0 0 12px 12px;
+  color: black;
+}
+
+.mediCardBody p {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #322c2c;
+}
+
+/* Different categories ke background aur left border */
+.mediHospitalSection {
+  background: #e3f2fd;
+  border-left: 5px solid #0078d4;
+}
+
+.mediLabSection {
+  background: #fce4ec;
+  border-left: 5px solid #d81b60;
+}
+
+.mediSpecialistSection {
+  background: #ede7f6;
+  border-left: 5px solid #5e35b1;
+}
+
+.mediMedicalStoreSection {
+  background: #e8f5e9;
+  border-left: 5px solid #2e7d32;
+}

@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.18.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "ogdcl-employee",
+    "libraryId": "efe7ad98-2945-4241-b23b-878f572a9ca7",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "ogdcl-employee",
+    "solutionShortDescription": "ogdcl-employee description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

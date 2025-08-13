@@ -1,0 +1,30 @@
+.employeeProfileCard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.profileCard {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 5px;
+  width: 200px;
+  text-align: center;
+}
+
+.profileImage {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.profileName {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.profileEmail {
+  font-size: 14px;
+  color: #666;
+}

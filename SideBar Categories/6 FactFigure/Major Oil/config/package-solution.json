@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "major-oil-client-side-solution",
+    "id": "80f131e6-c3d3-4339-8ab7-0e3d6943b4b8",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "MajorOil description"
+      },
+      "longDescription": {
+        "default": "MajorOil description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "major-oil Feature",
+        "description": "The feature that activates elements of the major-oil solution.",
+        "id": "8f64f2ff-e9a8-464c-8bd3-0e60936188ac",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/major-oil.sppkg"
+  }
+}

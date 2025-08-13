@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "medicalpart-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/medicalpart/MedicalpartWebPart.js",
+          "manifest": "./src/webparts/medicalpart/MedicalpartWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MedicalpartWebPartStrings": "lib/webparts/medicalpart/loc/{locale}.js"
+  }
+  
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "ogdcl-employee-client-side-solution",
+    "id": "efe7ad98-2945-4241-b23b-878f572a9ca7",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "ogdcl-employee description"
+      },
+      "longDescription": {
+        "default": "ogdcl-employee description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "ogdcl-employee Feature",
+        "description": "The feature that activates elements of the ogdcl-employee solution.",
+        "id": "98203acf-dd8c-4302-8ef0-fbc090ca4e1c",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/ogdcl-employee.sppkg"
+  }
+}

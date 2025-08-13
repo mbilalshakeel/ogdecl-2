@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "policies-solution-client-side-solution",
+    "id": "b9e55ec2-2537-415e-b52d-01b9a37db882",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "PoliciesSolution description"
+      },
+      "longDescription": {
+        "default": "PoliciesSolution description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "policies-solution Feature",
+        "description": "The feature that activates elements of the policies-solution solution.",
+        "id": "2666fc42-6a01-4e4f-85f1-637cc95b4aa7",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/policies-solution.sppkg"
+  }
+}

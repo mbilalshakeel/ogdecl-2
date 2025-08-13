@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "ogdcl-quick-link-client-side-solution",
+    "id": "54c40dcd-2c87-4064-9bff-b43ac2579242",
+    "version": "2.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "ogdcl QuickLink description"
+      },
+      "longDescription": {
+        "default": "ogdcl QuickLink description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "ogdcl-quick-link Feature",
+        "description": "The feature that activates elements of the ogdcl-quick-link solution.",
+        "id": "67245d38-c6b2-4ae7-b8c8-c351686fd28a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/ogdcl-quick-link.sppkg"
+  }
+}

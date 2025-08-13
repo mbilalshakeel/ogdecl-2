@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "from-temp-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/fromTemp/FromTempWebPart.js",
+          "manifest": "./src/webparts/fromTemp/FromTempWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FromTempWebPartStrings": "lib/webparts/fromTemp/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "industry-guideline-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/industryGuideline/IndustryGuidelineWebPart.js",
+          "manifest": "./src/webparts/industryGuideline/IndustryGuidelineWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "IndustryGuidelineWebPartStrings": "lib/webparts/industryGuideline/loc/{locale}.js"
+  }
+}

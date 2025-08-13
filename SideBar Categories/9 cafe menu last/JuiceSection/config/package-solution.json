@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "juice-section-client-side-solution",
+    "id": "e54ac921-2ae1-4938-994f-965ee7082151",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "JuiceSection description"
+      },
+      "longDescription": {
+        "default": "JuiceSection description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "juice-section Feature",
+        "description": "The feature that activates elements of the juice-section solution.",
+        "id": "63116fcd-e61a-4b71-a12c-2e4720691ecd",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/juice-section.sppkg"
+  }
+}

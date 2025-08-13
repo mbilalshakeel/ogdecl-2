@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "industry-resourses-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/industryResourses/IndustryResoursesWebPart.js",
+          "manifest": "./src/webparts/industryResourses/IndustryResoursesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "IndustryResoursesWebPartStrings": "lib/webparts/industryResourses/loc/{locale}.js"
+  }
+}
